@@ -1,7 +1,7 @@
 # ModX
 The ultimate hub for customization, enhancements, and free gaming resources.
 
-# What is Xmod?
+# What is ModX?
 Xmod is a collection of guides, downloads, and resources designed to help users personalize their favorite applications and discover free gaming opportunities.
 
 # Features
