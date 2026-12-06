@@ -10,7 +10,7 @@ Xmod is a collection of guides, downloads, and resources designed to help users 
 - Free Games
 - Tutorials & Guides
 - Easy Downloads
-# Why Xmod?
+# Why ModX?
 ✔ Easy to use
 ✔ Frequently updated
 ✔ Community driven
